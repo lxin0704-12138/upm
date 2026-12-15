@@ -1,5 +1,5 @@
 # UPM
-学习材料
+大一、上学期
 ## 1. [AC](https://github.com/lxin0704-12138/upm/tree/main/AC)
 - [Practica Lab](https://github.com/lxin0704-12138/upm/tree/main/AC/lab)
 ## 2. [Programme](https://github.com/lxin0704-12138/upm/tree/main/programme)
